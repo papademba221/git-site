@@ -1,0 +1,62 @@
+p{
+    color: royalblue;
+}
+
+img{
+    width: 10%;
+    height: 20%;
+
+}
+
+.menu ul{
+    list-style: none;
+    background: linear-gradient(to right, rgb(95, 146, 44), rgb(100, 180, 40));
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+.menu ul li{
+    margin: 0 20px;
+}
+
+.menu ul li a{
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border-radius: 5px;
+}
+
+body {
+    margin: 0;
+    font-family: arial, sans-serif;
+}
+
+
+.Social-icons {
+    background-color: white;
+    text-align: right;
+    padding: 5px 10px;
+}
+
+.Social-icons a {
+    color: #000;
+    font-size: 20px;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.Social-icons a:hover {
+    color: #32cd32;
+
+}
